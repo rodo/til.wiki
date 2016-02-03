@@ -9,3 +9,5 @@ CREATE TRIGGER es_update_article
 ```
 
 Thanks to https://github.com/Mikulas/pg-es-fdw
+
+Ref : http://www.postgresql.org/docs/current/static/sql-createtrigger.html
